@@ -1,24 +1,23 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
     <link rel="stylesheet" href="style.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Amazon Clone</title>
 </head>
 <body>
-    <div id="tophead">
- <h1 id="webname"> amazon.in</h1>
- <form action="/search-results" method="get">
-  <input type="search" id="site-search" name="q" placeholder="Search amazon.in" >
-  <button type="submit">Search</button>
-</form>
-
-
-
-</div>
-    
-
-
+    <header id="tophead">
+        <div id="webname">
+            <div id="logo"></div> 
+        </div>
+        <form action="/search-results" method="get">
+            <input type="search" id="site-search" name="q" placeholder="Search amazon.in">
+            <button type="submit" id="search-button">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+        </form>
+    </header>
 </body>
 </html>

@@ -1,7 +1,63 @@
 #tophead{
-     background-color: rgb(19,25,33);
-     
+    background-color: rgb(19,25,33);
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    padding: 10px 20px;
+    gap: 60px; /* Add spacing between logo and search */
 }
+
 #webname{
-    color: white;
+    height: 50px;
+    width: 100px;
+    flex-shrink: 0; /* Prevent logo from shrinking */
+}
+
+#logo{
+    background-image: url("amazon_logo.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 150%;
+    width: 150%;
+}
+
+form {
+    display: flex;
+    flex-direction: row; /* Ensure horizontal alignment */
+    align-items: center; /* Vertically center items */
+    flex: 1; /* Allow search form to take available space */
+    max-width: 600px; /* Limit search bar width */
+}
+    
+
+#site-search{
+    width: 100%;
+    padding: 10px 20px;
+    font-size: 18px;
+    border: 2px solid #ccc;
+    border-radius: 5px 0 0 5px; /* Round only left corners */
+    box-sizing: border-box;
+    border-right: none; /* Remove right border to connect with button */
+}
+
+#search-button{
+    padding: 8px 25px;
+    background-color: #febd69;
+    border: none;
+    border-radius: 0 4px 4px 0;
+    cursor: pointer;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.2s;
+}
+
+#search-button:hover {
+    background-color: #f3a847;
 }
